@@ -1,0 +1,16 @@
+---
+layout: null
+---
+[
+{% for t in site.topics %}
+  {
+    "title": {{ t.title | jsonify }},
+    "url": {{ t.url | relative_url | jsonify }},
+    "framework": {{ t.framework | jsonify }},
+    "status": {{ t.status | jsonify }},
+    "tags": {{ t.tags | jsonify }},
+    "summary": {{ t.summary | jsonify }},
+    "content": {{ t.content | strip_html | normalize_whitespace | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{% endfor %}
+]

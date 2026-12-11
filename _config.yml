@@ -1,0 +1,27 @@
+# Site settings. Edit the three YOUR-... values, then you're set.
+title: Verified Accounting Guide
+description: A searchable personal guide to accounting concepts, with resources I've checked for clarity, relevance, and current practice.
+author: Charity Emerson
+
+# For a project site at https://cjemerson2.github.io/accounting-resources
+url: "https://cjemerson2.github.io"
+baseurl: "/accounting-resources"
+
+markdown: kramdown
+
+collections:
+  topics:
+    output: true
+    permalink: /topics/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: "topics"
+    values:
+      layout: topic
+
+exclude:
+  - CLAUDE.md
+  - README.md
+  - _templates

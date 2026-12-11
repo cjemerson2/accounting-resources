@@ -1,0 +1,38 @@
+---
+layout: default
+---
+<article class="topic">
+  <p class="crumb"><a href="{{ '/' | relative_url }}">&larr; All topics</a></p>
+  <h1>{{ page.title }}</h1>
+
+  <p class="badges">
+    <span class="badge fw">{{ page.framework | default: "Framework not set" }}</span>
+    {% if page.status == "verified" %}
+      <span class="badge ok">Verified against source</span>
+    {% else %}
+      <span class="badge warn">My notes (not yet verified)</span>
+    {% endif %}
+    {% if page.ifrs_differs %}<span class="badge warn">IFRS differs</span>{% endif %}
+    {% for tag in page.tags %}<span class="badge tag">{{ tag }}</span>{% endfor %}
+  </p>
+
+  {{ content }}
+
+  {% if page.related and page.related.size > 0 %}
+  <h2>Related topics</h2>
+  <ul class="related">
+    {% for slug in page.related %}
+      {% assign r = site.topics | where: "slug", slug | first %}
+      {% if r %}
+        <li><a href="{{ r.url | relative_url }}">{{ r.title }}</a>{% if r.summary %}<br><span class="muted">{{ r.summary }}</span>{% endif %}</li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  <p class="dates">
+    Added {{ page.added | date: "%B %-d, %Y" }}
+    &middot;
+    Last checked for currency {{ page.last_verified | date: "%B %-d, %Y" }}
+  </p>
+</article>
