@@ -1,0 +1,42 @@
+# Verified Accounting Guide: instructions for Claude Code
+
+This is a personal accounting study site built with Jekyll and hosted on GitHub Pages. The owner is a student. The site's whole purpose is trust: every entry says whether it is GAAP, IFRS, or both, links to a source, and shows when it was last checked.
+
+## Structure
+
+- `_topics/` has one Markdown file per topic. Filenames are lowercase-with-hyphens (e.g. `revenue-recognition.md`).
+- `_templates/topic-template.md` is the template. Every new topic starts from it and keeps its section order: What it is, Official wording (GAAP), IFRS differences, Learn more, Practice problem (with the `<details markdown="1">` solution dropdown).
+- `_layouts/topic.html` prints the framework badge, verified status, "IFRS differs" badge, the Related topics list (from `related`), and the "Added / Last checked" line from the front matter. Never type those into a topic body.
+- Granularity: a broad area (e.g. intangible assets) gets an overview page. Split a type into its own page only when its treatment differs, its resources differ, or it is something the owner would search for by name. Link overview and subtopics through `related`.
+- `search.json`, `assets/search.js`, `index.md`, and `needs-review.md` read the front matter, so no manual list needs updating when a topic is added.
+- `did-it-work.md` and the three problem lines at the top of `index.md` are the owner's own writing for the class project. Don't rewrite them unless asked.
+
+## Adding a topic
+
+When the owner gives a topic name plus raw notes, links, or a homework problem:
+
+1. Copy the template into `_topics/<topic-name>.md`.
+2. Set `added` and `last_verified` to today's date (YYYY-MM-DD).
+3. The site focuses on GAAP treatment. Set `framework` to GAAP unless the owner says otherwise. If IFRS treats the topic differently, set `ifrs_differs: true` and fill in the "IFRS differences" section with what the owner said; if the owner hasn't said, leave `TODO: ask whether IFRS differs` there. Don't guess IFRS treatment from memory.
+3a. Set `related` to a list of other topic filenames (without `.md`) that connect to this one, e.g. `related: [goodwill]`. Only list topics that exist in `_topics/`, or that the owner plans to create. When adding a topic, also add it to the `related` list of the topics it connects to, so links go both ways.
+4. Set `status: notes` always. Only change it to `verified` when the owner says they have checked the official wording and the links.
+5. Draft "What it is" from the owner's notes in plain English. Keep the owner's own explanations where they gave them.
+6. Put the owner's links under "Learn more", each with a short note on why it helps. Do not add links the owner did not provide, and do not invent URLs.
+7. Write a practice problem with a worked solution in the dropdown, only if asked or if the owner supplied one.
+
+## Hard rules
+
+- **Never invent official wording.** If the owner has not supplied the standard's text and the source, write `TODO: add official wording and source` in that section. Do not paste standards text from memory.
+- Quote standards only briefly (a sentence or two) with a citation and link. The rest is the owner's own words.
+- Do not claim a source was checked unless the owner said they checked it.
+- Mark anything uncertain with `TODO: verify` so the owner sees it.
+
+## Re-checking a topic
+
+When the owner says they re-checked a topic, update only `last_verified` to today's date (and `status` if they say so). Change nothing else.
+
+## Preview and publish
+
+- Preview locally (if Ruby and the `github-pages` gem are installed): `bundle exec jekyll serve`
+- Publish: commit and push to the `main` branch. GitHub Pages rebuilds the live site in a minute or two.
+- Before pushing, confirm front matter on any new or changed topic has all required fields: title, framework, status, tags, summary, added, last_verified.
