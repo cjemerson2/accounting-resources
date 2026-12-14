@@ -47,12 +47,10 @@ A searchable guide to accounting concepts. Each topic says whether it follows GA
 
 **How it was used, and by whom:** [Add in your own words after testing.]
 
-**Did it fix the problem? How do you know:** [Add in your own words after testing.]
+**Did it fix the problem? How do you know:** Yes and no. The initial problem of finding resources is not solved, and the site is too bare-bones right now to be an entirely helpful solution. However, if I continue to add to and refine it, it will become a better solution. I think the issue isn't the concept; I just haven't had enough time to add content yet. This solution isn't an instantaneous fix but a continual process that will show its effectiveness over time.
 
 **What I changed after testing:** [Add in your own words after testing.]
 
 </div>
-
-My full before-and-after log is on the [Did it work?]({{ '/did-it-work/' | relative_url }}) page.
 
 <script src="{{ '/assets/search.js' | relative_url }}"></script>
