@@ -46,4 +46,5 @@ When the owner says they re-checked a topic, update only `last_verified` to toda
 
 - `presentation.html` (at `/presentation/`) is the two-minute landing slide for the class presentation: name at top, the three-line problem statement on the left, and two cards on the right (The solution links to the home page, Takeaways opens `takeaways.html` at `/presentation/takeaways/`). Both use `assets/slides.css`.
 - The problem lines on the slide are a copy of the ones in `index.md`. When the owner changes one, update the other to match.
-- The takeaways are the owner's own words. Don't write them for her.
+- The takeaways slide has three cards (What did this make you think?, The biggest lesson, The hardest part). The gray prompts are placeholders for the owner's own words. Don't write the answers for her.
+- The guide's header has a Slides link, so during the presentation she can get from the live tool back to the main slide.
