@@ -5,6 +5,8 @@ title: Home
 
 # {{ site.title }}
 
+## The problem
+
 <div class="problem" markdown="1">
 
 **The problem I'm solving is** the loss of time and focus that comes from finding clear, relevant, and current resources while studying and reviewing accounting concepts, **for** myself as an accounting student.
@@ -14,6 +16,10 @@ title: Home
 **Fixed when** I can find a resource I trust for a concept in under [2] minutes, without leaving my study or review flow.
 
 </div>
+
+## The solution
+
+A searchable guide to accounting concepts. Each topic says whether it follows GAAP, IFRS, or both, links to its sources, and shows when it was last checked. Search below, or see which topics are [due for a re-check]({{ '/needs-review/' | relative_url }}).
 
 <div class="search-row">
   <input type="search" id="search-box" placeholder="Search concepts, tags, or keywords" data-index="{{ '/search.json' | relative_url }}" aria-label="Search topics">
@@ -34,5 +40,19 @@ title: Home
 {% endfor %}
 </ul>
 </noscript>
+
+## Did it work?
+
+<div class="problem" markdown="1">
+
+**How it was used, and by whom:** [Add in your own words after testing.]
+
+**Did it fix the problem? How do you know:** [Add in your own words after testing.]
+
+**What I changed after testing:** [Add in your own words after testing.]
+
+</div>
+
+My full before-and-after log is on the [Did it work?]({{ '/did-it-work/' | relative_url }}) page.
 
 <script src="{{ '/assets/search.js' | relative_url }}"></script>

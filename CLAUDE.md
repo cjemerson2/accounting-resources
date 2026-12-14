@@ -9,7 +9,8 @@ This is a personal accounting study site built with Jekyll and hosted on GitHub 
 - `_layouts/topic.html` prints the framework badge, verified status, "IFRS differs" badge, the Related topics list (from `related`), and the "Added / Last checked" line from the front matter. Never type those into a topic body.
 - Granularity: a broad area (e.g. intangible assets) gets an overview page. Split a type into its own page only when its treatment differs, its resources differ, or it is something the owner would search for by name. Link overview and subtopics through `related`.
 - `search.json`, `assets/search.js`, `index.md`, and `needs-review.md` read the front matter, so no manual list needs updating when a topic is added.
-- `did-it-work.md` and the three problem lines at the top of `index.md` are the owner's own writing for the class project. Don't rewrite them unless asked.
+- `did-it-work.md`, the three problem lines at the top of `index.md`, and the three "Did it work?" answers at the bottom of `index.md` are the owner's own writing for the class project. Don't rewrite them unless asked.
+- The home page is graded from the live site and must keep this order: The problem (three lines, word for word), The solution (the search tool), Did it work? (How it was used, and by whom / Did it fix the problem? How do you know / What I changed after testing), then the owner's name in the footer.
 
 ## Adding a topic
 
