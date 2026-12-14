@@ -27,11 +27,11 @@ A searchable guide to accounting concepts. Each topic says whether it follows GA
 
 <div class="problem" markdown="1">
 
-**How it was used, and by whom:** [Add in your own words after testing.]
+**How it was used, and by whom:** I tested the site myself, since I'm the student with this problem, by searching for topics the way I would while studying.
 
 **Did it fix the problem? How do you know:** Yes and no. The initial problem of finding resources is not solved, and the site is too bare-bones right now to be an entirely helpful solution. However, if I continue to add to and refine it, it will become a better solution. I think the issue isn't the concept; I just haven't had enough time to add content yet. This solution isn't an instantaneous fix but a continual process that will show its effectiveness over time.
 
-**What I changed after testing:** [Add in your own words after testing.]
+**What I changed after testing:** I changed the flow of the site and reviewed how the pages looked, then updated the styles and appearance to make it more user-friendly. I also added a search by resource type, so I can find a specific format when I want one. In the future, once I've reviewed the content in more detail, I want to add a filter that shows whether a source is an online resource or from my own notes and textbooks.
 
 </div>
 
