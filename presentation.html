@@ -1,0 +1,51 @@
+---
+layout: null
+permalink: /presentation/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.author }} | BMIS 235 Final Project</title>
+  <link rel="stylesheet" href="{{ '/assets/slides.css' | relative_url }}">
+</head>
+<body>
+  <main class="slide">
+    <header class="slide-head">
+      <h1>{{ site.author }}</h1>
+      <span class="course">BMIS 235 &middot; Final Project</span>
+    </header>
+
+    <div class="slide-body">
+      <section aria-label="Problem statement">
+        <div class="point">
+          <h2>The problem</h2>
+          <p>The problem I'm solving is the loss of time and focus that comes from finding clear, relevant, and current resources while studying and reviewing accounting concepts, for myself as an accounting student.</p>
+        </div>
+        <div class="point">
+          <h2>How I found it</h2>
+          <p class="todo">[Add your evidence here, e.g. "Over N study sessions I logged M interruptions averaging X minutes each."]</p>
+        </div>
+        <div class="point">
+          <h2>What "fixed" looks like</h2>
+          <p>Fixed when I can find a resource I trust for a concept in under [2] minutes, without leaving my study or review flow.</p>
+        </div>
+      </section>
+
+      <nav class="cards" aria-label="Presentation">
+        <a class="card solution" href="{{ '/' | relative_url }}">
+          <span class="label">Card 1</span>
+          <span class="title">The solution &rarr;</span>
+          <span class="desc">My Verified Accounting Guide: search a concept and get a resource I trust.</span>
+        </a>
+        <a class="card takeaways" href="{{ '/presentation/takeaways/' | relative_url }}">
+          <span class="label">Card 2</span>
+          <span class="title">Takeaways &rarr;</span>
+          <span class="desc">What I learned, and what was hardest.</span>
+        </a>
+      </nav>
+    </div>
+  </main>
+</body>
+</html>

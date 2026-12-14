@@ -41,3 +41,9 @@ When the owner says they re-checked a topic, update only `last_verified` to toda
 - Preview locally (if Ruby and the `github-pages` gem are installed): `bundle exec jekyll serve`
 - Publish: commit and push to the `main` branch. GitHub Pages rebuilds the live site in a minute or two.
 - Before pushing, confirm front matter on any new or changed topic has all required fields: title, framework, status, tags, summary, added, last_verified.
+
+## Presentation slides
+
+- `presentation.html` (at `/presentation/`) is the two-minute landing slide for the class presentation: name at top, the three-line problem statement on the left, and two cards on the right (The solution links to the home page, Takeaways opens `takeaways.html` at `/presentation/takeaways/`). Both use `assets/slides.css`.
+- The problem lines on the slide are a copy of the ones in `index.md`. When the owner changes one, update the other to match.
+- The takeaways are the owner's own words. Don't write them for her.
