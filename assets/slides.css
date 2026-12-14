@@ -7,25 +7,25 @@ html, body { margin: 0; height: 100%; }
 body {
   background: var(--paper); color: var(--ink);
   font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  display: flex; align-items: center; justify-content: center;
-  padding: 4vh 5vw;
+  display: flex;
+  padding: 3vh 5vw;
 }
-.slide { width: 100%; max-width: 1320px; }
+.slide { width: 100%; max-width: 1320px; margin: auto; } /* centers without cutting off the top when content is tall */
 
 .slide-head {
   display: flex; flex-wrap: wrap; gap: .5rem 2rem;
   align-items: baseline; justify-content: space-between;
-  border-bottom: 3px solid var(--ink); padding-bottom: .6rem; margin-bottom: 2.5rem;
+  border-bottom: 3px solid var(--ink); padding-bottom: .6rem; margin-bottom: 1.8rem;
 }
 .slide-head h1 { margin: 0; font-size: clamp(2.6rem, 5.5vw, 4.6rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.05; }
 .slide-head .course { font-size: clamp(1.1rem, 2vw, 1.8rem); font-weight: 600; color: var(--muted); }
 
 .slide-body { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2.5rem 4rem; align-items: start; }
 
-.point { border-left: 6px solid var(--rust); padding: .2rem 0 .2rem 1.6rem; margin: 0 0 1.8rem; }
+.point { border-left: 6px solid var(--rust); padding: .2rem 0 .2rem 1.6rem; margin: 0 0 1.3rem; }
 .point:last-child { margin-bottom: 0; }
 .point h2 { margin: 0 0 .3rem; font-size: clamp(1rem, 1.5vw, 1.35rem); font-weight: 700; color: var(--rust); }
-.point p { margin: 0; font-size: clamp(1.05rem, 1.6vw, 1.45rem); line-height: 1.45; }
+.point p { margin: 0; font-size: clamp(1rem, 1.45vw, 1.35rem); line-height: 1.4; }
 .todo { color: var(--muted); font-style: italic; }
 
 .cards { display: grid; gap: 2rem; }

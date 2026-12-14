@@ -11,7 +11,7 @@ title: Home
 
 **The problem I'm solving is** the loss of time and focus that comes from finding clear, relevant, and current resources while studying and reviewing accounting concepts, **for** myself as an accounting student.
 
-**How I know:** [Add your evidence here, e.g. "Over N study sessions I logged M interruptions averaging X minutes each."]
+**How I know:** When I study, I can spend up to 15 to 20 minutes looking for a resource that fits my topic. It has to follow US GAAP rather than IFRS (the standards used internationally), and I have to make sure it's up to date and still in practice. Even a search that only takes a couple of minutes makes me lose the focus I started with. It's also easier to get distracted while searching the web.
 
 **Fixed when** I can find a resource I trust for a concept in under [2] minutes, without leaving my study or review flow.
 
