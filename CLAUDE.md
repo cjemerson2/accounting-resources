@@ -5,7 +5,7 @@ This is a personal accounting study site built with Jekyll and hosted on GitHub 
 ## Structure
 
 - `_topics/` has one Markdown file per topic. Filenames are lowercase-with-hyphens (e.g. `revenue-recognition.md`).
-- `_templates/topic-template.md` is the template. Every new topic starts from it and keeps its section order: What it is, Official wording (GAAP), IFRS differences, Learn more, Practice problem (with the `<details markdown="1">` solution dropdown).
+- `_templates/topic-template.md` is the template. Every new topic starts from it and keeps its section order: What it is, Official wording (GAAP), IFRS differences, Learn more (with `### Videos`, `### Articles`, `### Problem walkthroughs` subsections), Practice problem (with the `<details markdown="1">` solution dropdown).
 - `_layouts/topic.html` prints the framework badge, verified status, "IFRS differs" badge, the Related topics list (from `related`), and the "Added / Last checked" line from the front matter. Never type those into a topic body.
 - Granularity: a broad area (e.g. intangible assets) gets an overview page. Split a type into its own page only when its treatment differs, its resources differ, or it is something the owner would search for by name. Link overview and subtopics through `related`.
 - `search.json`, `assets/search.js`, `search.md` (the search page at `/search/`), and `needs-review.md` read the front matter, so no manual list needs updating when a topic is added.
@@ -22,7 +22,7 @@ When the owner gives a topic name plus raw notes, links, or a homework problem:
 3a. Set `related` to a list of other topic filenames (without `.md`) that connect to this one, e.g. `related: [goodwill]`. Only list topics that exist in `_topics/`, or that the owner plans to create. When adding a topic, also add it to the `related` list of the topics it connects to, so links go both ways.
 4. Set `status: notes` always. Only change it to `verified` when the owner says they have checked the official wording and the links.
 5. Draft "What it is" from the owner's notes in plain English. Keep the owner's own explanations where they gave them.
-6. Put the owner's links under "Learn more", each with a short note on why it helps. Do not add links the owner did not provide, and do not invent URLs.
+6. Put the owner's links under "Learn more", in the matching subsection (Videos, Articles, or Problem walkthroughs), each with a short note on why it helps. Delete any subsection that has no links, and the Practice problem section if there is none: the search page's resource-type filter and its "Jump to" links come from which of these headings exist (ids `videos`, `articles`, `problem-walkthroughs`, `practice-problem`, read in `search.json`). Keep those heading names exactly. Do not add links the owner did not provide, and do not invent URLs.
 7. Write a practice problem with a worked solution in the dropdown, only if asked or if the owner supplied one.
 
 ## Hard rules

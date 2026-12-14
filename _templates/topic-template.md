@@ -26,8 +26,19 @@ If IFRS treats this differently, say how in a few sentences and cite the standar
 
 ## Learn more
 
-- [Resource title](https://example.com): why it helped, what it covers
+<!-- Keep only the subsections that have links; delete any that are empty. The search page uses these headings to jump straight to a resource type. -->
+
+### Videos
+
 - [Video title](https://example.com): what it covers, length
+
+### Articles
+
+- [Article or website title](https://example.com): why it helped, what it covers
+
+### Problem walkthroughs
+
+- [Walkthrough title](https://example.com): which kind of problem it works through
 
 ## Practice problem
 

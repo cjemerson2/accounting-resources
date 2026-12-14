@@ -10,6 +10,7 @@ layout: null
     "status": {{ t.status | jsonify }},
     "tags": {{ t.tags | jsonify }},
     "summary": {{ t.summary | jsonify }},
+    "types": [{% assign sep = "" %}{% if t.content contains 'id="videos"' %}{{ sep }}"videos"{% assign sep = "," %}{% endif %}{% if t.content contains 'id="articles"' %}{{ sep }}"articles"{% assign sep = "," %}{% endif %}{% if t.content contains 'id="problem-walkthroughs"' %}{{ sep }}"problem-walkthroughs"{% assign sep = "," %}{% endif %}{% if t.content contains 'id="practice-problem"' %}{{ sep }}"practice-problem"{% endif %}],
     "content": {{ t.content | strip_html | normalize_whitespace | jsonify }}
   }{% unless forloop.last %},{% endunless %}
 {% endfor %}

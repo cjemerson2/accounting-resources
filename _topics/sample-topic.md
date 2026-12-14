@@ -26,8 +26,17 @@ No significant difference (sample). Real entries note how IFRS differs, if it do
 
 ## Learn more
 
-- [Example resource](https://example.com): why it helped
+### Videos
+
 - [Example video](https://example.com): what it covers
+
+### Articles
+
+- [Example article](https://example.com): why it helped
+
+### Problem walkthroughs
+
+- [Example walkthrough](https://example.com): which kind of problem it works through
 
 ## Practice problem
 

@@ -6,7 +6,7 @@ permalink: /search/
 
 # Search the topics
 
-Type a concept, tag, or keyword. Filter by GAAP or IFRS.
+Type a concept, tag, or keyword. Filter by GAAP or IFRS, or by the kind of resource you want. Click a result to jump straight to that part of the topic.
 
 <div class="search-row">
   <input type="search" id="search-box" placeholder="Search concepts, tags, or keywords" data-index="{{ '/search.json' | relative_url }}" aria-label="Search topics">
@@ -14,6 +14,13 @@ Type a concept, tag, or keyword. Filter by GAAP or IFRS.
     <option value="">GAAP and IFRS</option>
     <option value="GAAP">GAAP</option>
     <option value="IFRS">IFRS</option>
+  </select>
+  <select id="type-filter" aria-label="Filter by resource type">
+    <option value="">All resource types</option>
+    <option value="videos">Videos</option>
+    <option value="articles">Articles</option>
+    <option value="problem-walkthroughs">Problem walkthroughs</option>
+    <option value="practice-problem">Practice problems</option>
   </select>
 </div>
 <p id="result-count"></p>
