@@ -39,7 +39,8 @@ When the owner says they re-checked a topic, update only `last_verified` to toda
 ## Preview and publish
 
 - Preview locally (if Ruby and the `github-pages` gem are installed): `bundle exec jekyll serve`
-- Publish: commit and push to the `main` branch. GitHub Pages rebuilds the live site in a minute or two.
+- Publish: commit and push to the `main` branch. The graded live site is on Cloudflare Workers, which rebuilds from `main` using `wrangler.jsonc` (runs `bundle exec jekyll build --baseurl ''` and serves `_site`). The `Gemfile` lists the gems that build needs. GitHub Pages also builds from `main` with the `/accounting-resources` baseurl in `_config.yml`.
+- The owner has said to push changes straight to `main`, with no pull request, unless she asks for one.
 - Before pushing, confirm front matter on any new or changed topic has all required fields: title, framework, status, tags, summary, added, last_verified.
 
 ## Presentation slides

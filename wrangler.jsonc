@@ -1,0 +1,14 @@
+// Cloudflare Workers settings for the live site.
+// Builds the Jekyll site into _site, then serves those files.
+// --baseurl '' because on Cloudflare the site lives at the root of its address,
+// not under /accounting-resources/ like on GitHub Pages.
+{
+  "name": "accounting-resources",
+  "compatibility_date": "2026-12-01",
+  "build": {
+    "command": "bundle install && bundle exec jekyll build --baseurl ''"
+  },
+  "assets": {
+    "directory": "./_site"
+  }
+}

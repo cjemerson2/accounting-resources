@@ -23,5 +23,10 @@ defaults:
 
 exclude:
   - CLAUDE.md
+  - wrangler.jsonc
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
   - README.md
   - _templates
