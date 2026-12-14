@@ -12,13 +12,11 @@ last_verified: 2026-12-14
 
 ## What it is
 
-An intangible asset is something a company owns that has value but that you can't physically touch. Financial assets don't count, even though they aren't physical either. Goodwill is also kept separate: when accountants say "intangible assets," they mean the intangible assets other than goodwill.
-
 ## Official wording (GAAP)
 
 > Assets (not including financial assets) that lack physical substance. (The term intangible assets is used to refer to intangible assets other than goodwill.)
 
-Source: FASB Accounting Standards Codification (ASC), Master Glossary, from the official FASB ASC site.
+Source: [FASB Accounting Standards Codification (ASC), Master Glossary](https://asc.fasb.org/MasterGlossary)
 
 ## IFRS differences
 
