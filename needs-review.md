@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Needs review
+permalink: /needs-review/
 ---
 
 # Needs review
