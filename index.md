@@ -13,33 +13,15 @@ title: Home
 
 **How I know:** When I study, I can spend up to 15 to 20 minutes looking for a resource that fits my topic. It has to follow US GAAP rather than IFRS (the standards used internationally), and I have to make sure it's up to date and still in practice. Even a search that only takes a couple of minutes makes me lose the focus I started with. It's also easier to get distracted while searching the web.
 
-**Fixed when** I can find a resource I trust for a concept in under [2] minutes, without leaving my study or review flow.
+**Fixed when** I can find a resource I trust for a concept in under 5 minutes, without leaving my study or review flow.
 
 </div>
 
 ## The solution
 
-A searchable guide to accounting concepts. Each topic says whether it follows GAAP, IFRS, or both, links to its sources, and shows when it was last checked. Search below, or see which topics are [due for a re-check]({{ '/needs-review/' | relative_url }}).
+A searchable guide to accounting concepts. Each topic says whether it follows GAAP, IFRS, or both, links to its sources, and shows when it was last checked. Search the topics, or see which topics are [due for a re-check]({{ '/needs-review/' | relative_url }}).
 
-<div class="search-row">
-  <input type="search" id="search-box" placeholder="Search concepts, tags, or keywords" data-index="{{ '/search.json' | relative_url }}" aria-label="Search topics">
-  <select id="framework-filter" aria-label="Filter by framework">
-    <option value="">GAAP and IFRS</option>
-    <option value="GAAP">GAAP</option>
-    <option value="IFRS">IFRS</option>
-  </select>
-</div>
-<p id="result-count"></p>
-<ul id="topic-list"></ul>
-
-<noscript>
-<ul>
-{% assign sorted = site.topics | sort: "title" %}
-{% for t in sorted %}
-  <li><a href="{{ t.url | relative_url }}">{{ t.title }}</a> ({{ t.framework }})</li>
-{% endfor %}
-</ul>
-</noscript>
+<p><a class="cta" href="{{ '/search/' | relative_url }}">Search the topics &rarr;</a></p>
 
 ## Did it work?
 
@@ -53,4 +35,3 @@ A searchable guide to accounting concepts. Each topic says whether it follows GA
 
 </div>
 
-<script src="{{ '/assets/search.js' | relative_url }}"></script>
