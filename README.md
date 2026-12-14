@@ -1,4 +1,4 @@
-# Verified Accounting Guide
+# Accounting Resource Hub
 
 A searchable personal study guide for accounting concepts. Each topic is labeled GAAP, IFRS, or both, links to sources, and shows when it was added and last checked.
 

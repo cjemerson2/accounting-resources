@@ -1,4 +1,4 @@
-# Verified Accounting Guide: instructions for Claude Code
+# Accounting Resource Hub: instructions for Claude Code
 
 This is a personal accounting study site built with Jekyll and hosted on GitHub Pages. The owner is a student. The site's whole purpose is trust: every entry says whether it is GAAP, IFRS, or both, links to a source, and shows when it was last checked.
 
