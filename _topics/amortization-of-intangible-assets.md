@@ -22,7 +22,7 @@ Source: [FASB Accounting Standards Codification (ASC), Master Glossary](https://
 
 ### AccountingCoach
 
-> In general, the word amortization means to systematically reduce a balance over time. In accounting, amortization is conceptually similar to the [depreciation](https://www.accountingcoach.com/blog/what-is-depreciation) of a plant asset or the [depletion](https://www.accountingcoach.com/blog/what-is-depletion) of a natural resource.
+> In general, the word amortization means to systematically reduce a balance over time. In accounting, amortization is conceptually similar to the depreciation of a plant asset or the depletion of a natural resource.
 
 Source: [AccountingCoach: Amortization](https://www.accountingcoach.com/blog/amortization)
 

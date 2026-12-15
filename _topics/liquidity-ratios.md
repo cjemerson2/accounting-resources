@@ -22,15 +22,15 @@ Source: [FASB Accounting Standards Codification (ASC), Master Glossary](https://
 
 ### Current ratio
 
-> The current ratio is a financial ratio that shows the proportion of a company's [current assets](https://www.accountingcoach.com/blog/what-is-a-current-asset) to its [current liabilities](https://www.accountingcoach.com/blog/what-is-a-current-liability). The current ratio is often classified as a liquidity ratio and a larger current ratio is better than a smaller one. However, a company's [liquidity](https://www.accountingcoach.com/blog/what-is-liquidity) is dependent on converting the current assets to cash in time to pay its obligations.
+> The current ratio is a financial ratio that shows the proportion of a company's current assets to its current liabilities. The current ratio is often classified as a liquidity ratio and a larger current ratio is better than a smaller one. However, a company's liquidity is dependent on converting the current assets to cash in time to pay its obligations.
 
 Source: [AccountingCoach: Current ratio](https://www.accountingcoach.com/blog/current-ratio-2)
 
 ### Quick (acid-test) ratio
 
-> The quick ratio is a financial ratio used to gauge a company's [liquidity](https://www.accountingcoach.com/blog/what-is-liquidity). The quick ratio is also known as the [acid test ratio](https://www.accountingcoach.com/blog/quick-ratio-acid-test-ratio).
+> The quick ratio is a financial ratio used to gauge a company's liquidity. The quick ratio is also known as the acid test ratio.
 >
-> The quick ratio compares the total amount of cash and cash equivalents + [marketable securities](https://www.accountingcoach.com/blog/what-are-marketable-securities) + [accounts receivable](https://www.accountingcoach.com/blog/what-is-accounts-receivable) to the amount of [current liabilities](https://www.accountingcoach.com/blog/what-is-a-current-liability).
+> The quick ratio compares the total amount of cash and cash equivalents + marketable securities + accounts receivable to the amount of current liabilities.
 
 Source: [AccountingCoach: Quick ratio (acid-test ratio)](https://www.accountingcoach.com/blog/quick-ratio-acid-test)
 

@@ -32,6 +32,7 @@ To be determined: IFRS differences haven't been covered in class yet.
 ### Articles
 
 - [Investopedia: Intangible asset](https://www.investopedia.com/terms/i/intangibleasset.asp): a written overview of the topic
+- [Farhat Lectures: Types of intangible assets](https://farhatlectures.com/types-of-intangible-assets/): an overview of intangible assets and the different types
 
 ### Problem walkthroughs
 
