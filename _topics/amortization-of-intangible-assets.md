@@ -12,11 +12,19 @@ last_verified: 2026-12-15
 
 ## What it is
 
-## Official wording (GAAP)
+## Definitions
+
+### FASB ASC
 
 > The process of reducing a recognized liability systematically by recognizing gains or by reducing a recognized asset systematically by recognizing losses. In accounting for pension benefits or other postretirement benefits, amortization also means the systematic recognition in net periodic pension cost or other postretirement benefit cost over several periods of amounts previously recognized in other comprehensive income, that is, gains or losses, prior service cost or credits, and any transition obligation or asset.
 
 Source: [FASB Accounting Standards Codification (ASC), Master Glossary](https://asc.fasb.org/MasterGlossary)
+
+### AccountingCoach
+
+> In general, the word amortization means to systematically reduce a balance over time. In accounting, amortization is conceptually similar to the [depreciation](https://www.accountingcoach.com/blog/what-is-depreciation) of a plant asset or the [depletion](https://www.accountingcoach.com/blog/what-is-depletion) of a natural resource.
+
+Source: [AccountingCoach: Amortization](https://www.accountingcoach.com/blog/amortization)
 
 ## IFRS differences
 

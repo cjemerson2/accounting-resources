@@ -18,6 +18,43 @@ layout: default
 
   {{ content }}
 
+  {% comment %}
+    Resources shared with other topics: every link in this page's "Learn more" section
+    that also appears on another topic page. Built automatically; nothing to maintain.
+  {% endcomment %}
+  {% assign lm_parts = content | split: '<h2 id="learn-more"' %}
+  {% assign shared_html = "" %}
+  {% if lm_parts.size > 1 %}
+    {% assign lm = lm_parts[1] | split: '<h2 ' | first %}
+    {% assign anchors = lm | split: '<a href="' %}
+    {% for a in anchors offset: 1 %}
+      {% assign url = a | split: '"' | first %}
+      {% assign label = a | split: '</a>' | first | split: '">' | last %}
+      {% assign url_md = url | append: ")" %}
+      {% assign url_html = url | append: '"' %}
+      {% assign others = "" %}
+      {% for t in site.topics %}
+        {% if t.url != page.url %}
+          {% if t.content contains url_md or t.content contains url_html %}
+            {% capture one %}<a href="{{ t.url | relative_url }}">{{ t.title }}</a>{% endcapture %}
+            {% if others == "" %}{% assign others = one %}{% else %}{% assign others = others | append: ", " | append: one %}{% endif %}
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+      {% if others != "" %}
+        {% capture row %}<li><a href="{{ url }}">{{ label }}</a><br><span class="muted">Also on: {{ others }}</span></li>{% endcapture %}
+        {% assign shared_html = shared_html | append: row %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+  {% if shared_html != "" %}
+  <div class="shared" id="shared-resources">
+    <h2>Shared with other topics</h2>
+    <p class="muted">These resources also appear on other topics, a sign the topics overlap.</p>
+    <ul>{{ shared_html }}</ul>
+  </div>
+  {% endif %}
+
   {% if page.related and page.related.size > 0 %}
   <h2>Related topics</h2>
   <ul class="related">
