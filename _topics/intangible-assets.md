@@ -8,6 +8,7 @@ related: [amortization-of-intangible-assets, impairment-of-intangible-assets, go
 summary: Assets, other than financial assets and goodwill, that have no physical substance.
 added: 2026-12-14
 last_verified: 2026-12-14
+last_modified: 2026-12-15
 ---
 
 ## What It Is

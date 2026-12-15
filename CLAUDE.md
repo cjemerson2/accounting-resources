@@ -7,7 +7,7 @@ This is a personal accounting study site built with Jekyll and hosted on GitHub 
 - `_topics/` has one Markdown file per topic. Filenames are lowercase-with-hyphens (e.g. `revenue-recognition.md`).
 - `_templates/topic-template.md` is the template. Every new topic starts from it and keeps its section order: What It Is, Official Wording (GAAP), Learn More (with `### Videos`, `### Articles`, `### Problem Walkthroughs` subsections), Practice Problem (with the `<details markdown="1">` solution dropdown), IFRS Differences (last: the owner considers it less important). All section headings are in title case. When a topic quotes definitions from non-official sources (e.g. AccountingCoach) alongside or instead of the FASB ASC, title that section "Definitions" instead of "Official Wording (GAAP)", so it never calls a non-official source official. Each quote keeps its own Source line. Quoted definitions are plain text with no links inside them (the owner finds them distracting); the only link is on the Source line.
 - `_layouts/topic.html` also builds a "Shared with Other Topics" box automatically: any link in a topic's Learn more section that appears on another topic page is listed there with links to those topics. Reusing the same URL on two topics is enough; nothing needs updating by hand.
-- `_layouts/topic.html` prints the framework badge, verified status, "IFRS differs" badge, the Related topics list (from `related`), and the "Added / Page last modified" line from the front matter (the date is `last_verified`, which only changes when the owner re-checks a topic). Never type those into a topic body.
+- `_layouts/topic.html` prints the framework badge, verified status, "IFRS differs" badge, the Related topics list (from `related`), and the "Added / Page last modified" line from the front matter (the date is `last_modified`). Never type those into a topic body.
 - Granularity: a broad area (e.g. intangible assets) gets an overview page. Split a type into its own page only when its treatment differs, its resources differ, or it is something the owner would search for by name. Link overview and subtopics through `related`.
 - `search.json`, `assets/search.js`, `search.md` (the search page at `/search/`), and `needs-review.md` read the front matter, so no manual list needs updating when a topic is added.
 - The three problem lines at the top of `index.md`, and the three "Did it work?" answers at the bottom of `index.md` are the owner's own writing for the class project. Don't rewrite them unless asked.
@@ -18,7 +18,8 @@ This is a personal accounting study site built with Jekyll and hosted on GitHub 
 When the owner gives a topic name plus raw notes, links, or a homework problem:
 
 1. Copy the template into `_topics/<topic-name>.md`. Write the `title` in title case (capitalize each main word; keep short words like of, and, the, in, for lowercase unless first), e.g. "Amortization of Intangible Assets".
-2. Set `added` and `last_verified` to today's date (YYYY-MM-DD).
+2. Set `added`, `last_verified` and `last_modified` to today's date (YYYY-MM-DD).
+2a. Whenever you change anything in an existing topic file, set its `last_modified` to today's date. It shows as "Page last modified" at the bottom of the page. `last_verified` is separate: it only changes when the owner says she re-checked the topic, and the Needs review page sorts by it.
 3. The site focuses on GAAP treatment. Set `framework` to GAAP unless the owner says otherwise. If IFRS treats the topic differently, set `ifrs_differs: true` and fill in the "IFRS differences" section with what the owner said; if the owner hasn't said, leave `TODO: ask whether IFRS differs` there. Don't guess IFRS treatment from memory.
 3a. Set `related` to a list of other topic filenames (without `.md`) that connect to this one, e.g. `related: [goodwill]`. Only list topics that exist in `_topics/`, or that the owner plans to create. When adding a topic, also add it to the `related` list of the topics it connects to, so links go both ways.
 4. Set `status: notes` always. Only change it to `verified` when the owner says they have checked the official wording and the links.
@@ -35,7 +36,7 @@ When the owner gives a topic name plus raw notes, links, or a homework problem:
 
 ## Re-checking a topic
 
-When the owner says they re-checked a topic, update only `last_verified` to today's date (and `status` if they say so). Change nothing else.
+When the owner says they re-checked a topic, update only `last_verified` and `last_modified` to today's date (and `status` if they say so). Change nothing else.
 
 ## Versions
 
@@ -46,7 +47,7 @@ When the owner says they re-checked a topic, update only `last_verified` to toda
 - Preview locally (if Ruby and the `github-pages` gem are installed): `bundle exec jekyll serve`
 - Publish: commit and push to the `main` branch. The graded live site is on Cloudflare Workers, which rebuilds from `main` using `wrangler.jsonc` (runs `bundle exec jekyll build --baseurl ''` and serves `_site`). The `Gemfile` lists the gems that build needs. GitHub Pages also builds from `main` with the `/accounting-resources` baseurl in `_config.yml`.
 - The owner has said to push changes straight to `main`, with no pull request, unless she asks for one.
-- Before pushing, confirm front matter on any new or changed topic has all required fields: title, framework, status, tags, summary, added, last_verified.
+- Before pushing, confirm front matter on any new or changed topic has all required fields: title, framework, status, tags, summary, added, last_verified, last_modified.
 
 ## Presentation slides
 

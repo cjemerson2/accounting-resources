@@ -8,6 +8,7 @@ related: [intangible-assets, impairment-of-intangible-assets]
 summary: The FASB ASC definition of amortization, with a video and articles on amortizing intangible assets.
 added: 2026-12-15
 last_verified: 2026-12-15
+last_modified: 2026-12-15
 ---
 
 ## What It Is

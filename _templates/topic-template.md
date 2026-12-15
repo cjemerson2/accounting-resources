@@ -8,6 +8,7 @@ related: []                # filenames (without .md) of related topics, e.g. [go
 summary: One sentence that says what this concept is (used in search results).
 added: YYYY-MM-DD
 last_verified: YYYY-MM-DD
+last_modified: YYYY-MM-DD   # date this page was last edited; update on every change
 ---
 
 ## What It Is

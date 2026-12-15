@@ -8,6 +8,7 @@ related: []
 summary: Working capital, the current ratio, and the quick (acid-test) ratio, which measure whether a company can meet its short-term obligations.
 added: 2026-12-15
 last_verified: 2026-12-15
+last_modified: 2026-12-15
 ---
 
 ## What It Is
