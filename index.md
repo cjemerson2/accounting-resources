@@ -35,3 +35,14 @@ A searchable guide to accounting concepts. Each topic says whether it follows GA
 
 </div>
 
+## Takeaways
+
+<div class="problem" markdown="1">
+
+**What did this make me think?** Working on this made me realize that, while creating a solution, I kept finding other things that could be worked on or improved. It showed me how important it is to step back and look at the work from a different angle.
+
+**The biggest lesson:** The biggest lesson was understanding that you are always refining, and the first idea you think of isn't necessarily what the solution should be. Even if you keep the main idea, the solution may change and grow along with the process.
+
+**The hardest part:** The hardest part for me was having an idea and not being able to execute it instantly. Even with the "completion" of this final, I feel like my project has barely begun. Going step by step to get things the way I want, and having the patience that takes, was the most difficult part.
+
+</div>

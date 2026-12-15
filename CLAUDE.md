@@ -11,7 +11,7 @@ This is a personal accounting study site built with Jekyll and hosted on GitHub 
 - Granularity: a broad area (e.g. intangible assets) gets an overview page. Split a type into its own page only when its treatment differs, its resources differ, or it is something the owner would search for by name. Link overview and subtopics through `related`.
 - `search.json`, `assets/search.js`, `search.md` (the search page at `/search/`), and `needs-review.md` read the front matter, so no manual list needs updating when a topic is added.
 - The three problem lines at the top of `index.md`, and the three "Did it work?" answers at the bottom of `index.md` are the owner's own writing for the class project. Don't rewrite them unless asked.
-- The home page is graded from the live site and must keep this order: The problem (three lines, word for word), The solution (a short description and a button to the search page at `/search/`), Did it work? (How it was used, and by whom / Did it fix the problem? How do you know / What I changed after testing), then the owner's name in the footer.
+- The home page is graded from the live site and must keep this order: The problem (three lines, word for word), The solution (a short description and a button to the search page at `/search/`), Did it work? (How it was used, and by whom / Did it fix the problem? How do you know / What I changed after testing), then Takeaways (the owner's full answers), then the owner's name in the footer.
 
 ## Adding a topic
 
@@ -48,5 +48,5 @@ When the owner says they re-checked a topic, update only `last_verified` to toda
 
 - `presentation.html` (at `/presentation/`) is the two-minute landing slide for the class presentation: name at top, the three-line problem statement on the left, and two cards on the right (The solution links to the search page, Takeaways opens `takeaways.html` at `/presentation/takeaways/`). Both use `assets/slides.css`.
 - The problem lines on the slide are the owner's own shorter versions for presenting. The home page (`index.md`) keeps her longer versions. They are meant to differ: don't copy one over the other.
-- The takeaways slide has three cards (What did this make you think?, The biggest lesson, The hardest part). The gray prompts are placeholders for the owner's own words. Don't write the answers for her.
+- The takeaways slide has three cards (What did this make you think?, The biggest lesson, The hardest part), each with a one-sentence version of the owner's answer, shortened at her request. Her full answers, word for word, are in the Takeaways section at the bottom of the home page (`index.md`, after Did it work?). Don't rewrite either version unless asked.
 - The guide's header has a Slides link, so during the presentation she can get from the live tool back to the main slide.
