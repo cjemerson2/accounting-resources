@@ -12,7 +12,7 @@ last_verified: 2026-12-15
 
 ## What it is
 
-## Official wording (GAAP)
+## Definitions
 
 ### Working capital
 
