@@ -1,5 +1,5 @@
 ---
-title: Intangible assets
+title: Intangible Assets
 framework: GAAP
 ifrs_differs: false
 status: notes

@@ -1,5 +1,5 @@
 ---
-title: Amortization of intangible assets
+title: Amortization of Intangible Assets
 framework: GAAP
 ifrs_differs: false
 status: notes

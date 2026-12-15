@@ -17,7 +17,7 @@ This is a personal accounting study site built with Jekyll and hosted on GitHub 
 
 When the owner gives a topic name plus raw notes, links, or a homework problem:
 
-1. Copy the template into `_topics/<topic-name>.md`.
+1. Copy the template into `_topics/<topic-name>.md`. Write the `title` in title case (capitalize each main word; keep short words like of, and, the, in, for lowercase unless first), e.g. "Amortization of Intangible Assets".
 2. Set `added` and `last_verified` to today's date (YYYY-MM-DD).
 3. The site focuses on GAAP treatment. Set `framework` to GAAP unless the owner says otherwise. If IFRS treats the topic differently, set `ifrs_differs: true` and fill in the "IFRS differences" section with what the owner said; if the owner hasn't said, leave `TODO: ask whether IFRS differs` there. Don't guess IFRS treatment from memory.
 3a. Set `related` to a list of other topic filenames (without `.md`) that connect to this one, e.g. `related: [goodwill]`. Only list topics that exist in `_topics/`, or that the owner plans to create. When adding a topic, also add it to the `related` list of the topics it connects to, so links go both ways.

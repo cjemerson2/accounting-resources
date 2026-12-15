@@ -1,5 +1,5 @@
 ---
-title: Liquidity ratios
+title: Liquidity Ratios
 framework: GAAP
 ifrs_differs: false
 status: notes

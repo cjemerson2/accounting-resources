@@ -1,5 +1,5 @@
 ---
-title: Impairment of intangible assets
+title: Impairment of Intangible Assets
 framework: GAAP
 ifrs_differs: false
 status: notes
