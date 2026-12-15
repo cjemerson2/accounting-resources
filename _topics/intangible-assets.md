@@ -4,7 +4,7 @@ framework: GAAP
 ifrs_differs: false
 status: notes
 tags: [assets, intangibles, long-term-assets]
-related: [amortization-of-intangible-assets, impairment-of-intangible-assets]
+related: [amortization-of-intangible-assets, impairment-of-intangible-assets, goodwill]
 summary: Assets, other than financial assets and goodwill, that have no physical substance.
 added: 2026-12-14
 last_verified: 2026-12-14

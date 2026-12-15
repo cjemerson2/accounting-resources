@@ -4,7 +4,7 @@ framework: GAAP
 ifrs_differs: false
 status: notes
 tags: [impairment, impairment-testing, intangibles, assets, long-lived-assets, fair-value]
-related: [intangible-assets, amortization-of-intangible-assets]
+related: [intangible-assets, amortization-of-intangible-assets, goodwill]
 summary: The condition that exists when the carrying amount of a long-lived asset (asset group) exceeds its fair value.
 added: 2026-12-15
 last_verified: 2026-12-15
