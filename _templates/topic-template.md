@@ -10,21 +10,17 @@ added: YYYY-MM-DD
 last_verified: YYYY-MM-DD
 ---
 
-## What it is
+## What It Is
 
 Plain-English walkthrough in your own words. Explain it the way you wish a resource had explained it to you.
 
-## Official wording (GAAP)
+## Official Wording (GAAP)
 
 > Short excerpt of the official text (keep it brief).
 
 Source: [Standard name and paragraph, e.g. ASC 000-00-00-0](https://link-to-the-source)
 
-## IFRS differences
-
-If IFRS treats this differently, say how in a few sentences and cite the standard (e.g. IAS number). If there is no meaningful difference, write "No significant difference" or delete this section and set `ifrs_differs: false`.
-
-## Learn more
+## Learn More
 
 <!-- Keep only the subsections that have links; delete any that are empty. The search page uses these headings to jump straight to a resource type. -->
 
@@ -36,11 +32,11 @@ If IFRS treats this differently, say how in a few sentences and cite the standar
 
 - [Article or website title](https://example.com): why it helped, what it covers
 
-### Problem walkthroughs
+### Problem Walkthroughs
 
 - [Walkthrough title](https://example.com): which kind of problem it works through
 
-## Practice problem
+## Practice Problem
 
 Write the problem here.
 
@@ -50,3 +46,7 @@ Write the problem here.
 Write the solution key here, with the steps.
 
 </details>
+
+## IFRS Differences
+
+If IFRS treats this differently, say how in a few sentences and cite the standard (e.g. IAS number). If there is no meaningful difference, write "No significant difference" or delete this section and set `ifrs_differs: false`.

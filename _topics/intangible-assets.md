@@ -10,19 +10,15 @@ added: 2026-12-14
 last_verified: 2026-12-14
 ---
 
-## What it is
+## What It Is
 
-## Official wording (GAAP)
+## Official Wording (GAAP)
 
 > Assets (not including financial assets) that lack physical substance. (The term intangible assets is used to refer to intangible assets other than goodwill.)
 
 Source: [FASB Accounting Standards Codification (ASC), Master Glossary](https://asc.fasb.org/MasterGlossary)
 
-## IFRS differences
-
-To be determined: IFRS differences haven't been covered in class yet.
-
-## Learn more
+## Learn More
 
 ### Videos
 
@@ -34,6 +30,10 @@ To be determined: IFRS differences haven't been covered in class yet.
 - [Investopedia: Intangible asset](https://www.investopedia.com/terms/i/intangibleasset.asp): a written overview of the topic
 - [Farhat Lectures: Types of intangible assets](https://farhatlectures.com/types-of-intangible-assets/): an overview of intangible assets and the different types
 
-### Problem walkthroughs
+### Problem Walkthroughs
 
 - [Intangible assets problem walkthrough](https://www.youtube.com/watch?v=GJyNvmuQeQc): works through a problem step by step
+
+## IFRS Differences
+
+To be determined: IFRS differences haven't been covered in class yet.

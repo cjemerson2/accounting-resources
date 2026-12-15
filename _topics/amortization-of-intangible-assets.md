@@ -10,7 +10,7 @@ added: 2026-12-15
 last_verified: 2026-12-15
 ---
 
-## What it is
+## What It Is
 
 ## Definitions
 
@@ -26,11 +26,7 @@ Source: [FASB Accounting Standards Codification (ASC), Master Glossary](https://
 
 Source: [AccountingCoach: Amortization](https://www.accountingcoach.com/blog/amortization)
 
-## IFRS differences
-
-To be determined: IFRS differences haven't been covered in class yet.
-
-## Learn more
+## Learn More
 
 ### Videos
 
@@ -40,3 +36,7 @@ To be determined: IFRS differences haven't been covered in class yet.
 
 - [Corporate Finance Institute: Amortization of intangible assets](https://corporatefinanceinstitute.com/resources/accounting/amortization-of-intangible-assets/): an article about amortization
 - [Investopedia: Differences between amortization and impairment](https://www.investopedia.com/ask/answers/101314/what-are-differences-between-amortization-and-impairment.asp): discusses amortization and impairment side by side
+
+## IFRS Differences
+
+To be determined: IFRS differences haven't been covered in class yet.

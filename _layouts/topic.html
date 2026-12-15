@@ -49,14 +49,14 @@ layout: default
   {% endif %}
   {% if shared_html != "" %}
   <div class="shared" id="shared-resources">
-    <h2>Shared with other topics</h2>
+    <h2>Shared with Other Topics</h2>
     <p class="muted">These resources also appear on other topics, a sign the topics overlap.</p>
     <ul>{{ shared_html }}</ul>
   </div>
   {% endif %}
 
   {% if page.related and page.related.size > 0 %}
-  <h2>Related topics</h2>
+  <h2>Related Topics</h2>
   <ul class="related">
     {% for slug in page.related %}
       {% assign r = site.topics | where: "slug", slug | first %}
