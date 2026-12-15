@@ -22,7 +22,7 @@ h3, nav, .badge, input, select, summary { font-family: var(--sans); }
 h1 { font-size: 2.3rem; font-weight: 800; line-height: 1.2; margin: 1.4rem 0 .7rem; }
 h2 { font-size: 1.45rem; font-weight: 700; margin: 2.2rem 0 .6rem; border-bottom: 1px solid var(--line); padding-bottom: .3rem; }
 
-.site-header { border-bottom: 1px solid var(--line); background: var(--card); }
+.site-header { border-bottom: 1px solid var(--line); background: var(--card); position: sticky; top: 0; z-index: 10; } /* stays at the top while scrolling */
 input[type=search]:focus, select:focus { outline: 2px solid var(--palm); outline-offset: 1px; }
 .site-header .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: baseline; justify-content: space-between; padding-top: .8rem; padding-bottom: .8rem; }
 .site-title { font-weight: 800; font-size: 1.2rem; text-decoration: none; color: var(--fg); }
@@ -59,10 +59,10 @@ th, td { border: 1px solid var(--line); padding: .4rem .6rem; text-align: left; 
 .cta:hover, .cta:focus-visible { opacity: .9; }
 
 .jumps { display: inline-block; margin-top: .35rem; color: var(--muted); font-size: .85rem; font-family: var(--sans); }
-#topic-list a.badge.type { font-weight: 500; margin-right: .3rem; text-decoration: none; border: 1px solid var(--accent); color: var(--accent); }
+#topic-list a.badge.type { font-weight: 500; margin-right: .3rem; text-decoration: none; border: 1px solid var(--accent); color: var(--accent); background: #EADFCB; /* light Flax Linen tint */ }
 #topic-list a.badge.type:hover, #topic-list a.badge.type.on { background: var(--palm); color: var(--seashell); }
 h3 { font-size: .95rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; margin: 1.5rem 0 .3rem; }
-:target { scroll-margin-top: 1rem; }
+:target { scroll-margin-top: 5rem; } /* clears the sticky header */
 h2:target, h3:target { background: var(--warn-bg); border-radius: 4px; padding: 0 .3rem; }
 
 .shared { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--tangerine); border-radius: 6px; padding: .2rem 1.1rem .6rem; margin: 2rem 0 1rem; }

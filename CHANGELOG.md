@@ -4,6 +4,10 @@
 
 Changes made after version 1.0 go here.
 
+- Top bar (site name and menu) stays at the top of the screen while scrolling
+- "Jump to" buttons on the search page have a light Flax Linen background so they stand out
+- Topic pages say "Page last modified" instead of "Last checked for currency" (same date as before)
+
 ## Version 1.0 (December 15, 2026)
 
 The Accounting Resource Hub as of the BMIS 235 final. Saved at commit `a67dcfc` (a67dcfc5b497a4811e425841a710a1f104cb4c4c).
