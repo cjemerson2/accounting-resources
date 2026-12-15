@@ -1,0 +1,16 @@
+# Version history
+
+## Version 2.0 (in progress)
+
+Changes made after version 1.0 go here.
+
+## Version 1.0 (December 15, 2026)
+
+The Accounting Resource Hub as of the BMIS 235 final. Saved at commit `a67dcfc` (a67dcfc5b497a4811e425841a710a1f104cb4c4c).
+
+- Home page: The Problem, The Solution, Did It Work?, Takeaways, and name in the footer
+- Search page with GAAP/IFRS and resource-type filters, and "Jump to" links
+- Five topics: Intangible Assets, Amortization of Intangible Assets, Impairment of Intangible Assets, Goodwill, Liquidity Ratios
+- "Shared with Other Topics" and "Related Topics" links between topics
+- Presentation slide and Takeaways slide
+- Sun-Washed Laguna colors with Nanum Myeongjo and Albert Sans fonts

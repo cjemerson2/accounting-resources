@@ -37,6 +37,10 @@ When the owner gives a topic name plus raw notes, links, or a homework problem:
 
 When the owner says they re-checked a topic, update only `last_verified` to today's date (and `status` if they say so). Change nothing else.
 
+## Versions
+
+- Version 1.0 is the site at the commit recorded in `CHANGELOG.md`. Everything after it is version 2.0. When you make a change, add a short line for it under "Version 2.0 (in progress)" in `CHANGELOG.md`.
+
 ## Preview and publish
 
 - Preview locally (if Ruby and the `github-pages` gem are installed): `bundle exec jekyll serve`

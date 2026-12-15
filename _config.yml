@@ -29,4 +29,5 @@ exclude:
   - vendor
   - node_modules
   - README.md
+  - CHANGELOG.md
   - _templates
