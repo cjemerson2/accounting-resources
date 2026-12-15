@@ -33,5 +33,20 @@
       <p>Built by {{ site.author }}. Personal study resource; not official guidance.</p>
     </div>
   </footer>
+
+  <button type="button" class="to-top" aria-label="Back to top of page" hidden>TOP</button>
+  <script>
+    // Show the TOP button after scrolling down; clicking it scrolls back to the top.
+    (function () {
+      var btn = document.querySelector(".to-top");
+      var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      function update() { btn.hidden = window.scrollY < 400; }
+      btn.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" });
+      });
+      window.addEventListener("scroll", update, { passive: true });
+      update();
+    })();
+  </script>
 </body>
 </html>

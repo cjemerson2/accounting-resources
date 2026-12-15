@@ -8,6 +8,7 @@ Changes made after version 1.0 go here.
 - "Jump to" buttons on the search page have a light Flax Linen background so they stand out
 - Topic pages say "Page last modified", and the date now updates whenever the page is edited (new `last_modified` field). The Needs review page still sorts by when sources were last checked.
 - Top menu links (Home, Search, Needs review, Slides) are underlined and turn bold on hover
+- A TOP button appears in the bottom-right corner after scrolling down, and scrolls back to the top when clicked
 
 ## Version 1.0 (December 15, 2026)
 

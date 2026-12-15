@@ -72,3 +72,10 @@ h2:target, h3:target { background: var(--warn-bg); border-radius: 4px; padding: 
 .shared h2 { margin-top: .8rem; border-bottom: none; }
 .shared ul { padding-left: 1.2rem; }
 .shared li { margin: .4rem 0; }
+
+.to-top { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 20; padding: .6rem 1rem; border: none; border-radius: 999px;
+  background: var(--palm); color: var(--seashell); font: 700 .85rem/1 var(--sans); letter-spacing: .08em; cursor: pointer;
+  box-shadow: 0 4px 14px rgba(80, 54, 39, .25); }
+.to-top:hover { background: var(--espresso); }
+.to-top:focus-visible { outline: 3px solid var(--aperol); outline-offset: 3px; }
+.to-top[hidden] { display: none; }
